@@ -241,6 +241,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [web-dev](./plugins/web-dev)
 - [tailwind-best-practices](https://github.com/ofershap/tailwind-best-practices) - Tailwind CSS v4 patterns — stop agents from generating v3 code
 - [typescript-best-practices](https://github.com/ofershap/typescript-best-practices) - Modern TypeScript — strict mode, discriminated unions, satisfies
+- [paprika3d](https://github.com/Keeno-Corp/paprika3d) - Claude Code plugin for building and playtesting Three.js games.
 - [python-best-practices](https://github.com/ofershap/python-best-practices) - Modern Python 3.12+ — type hints, async, Pydantic v2
 - [sveltekit-best-practices](https://github.com/ofershap/sveltekit-best-practices) - SvelteKit — Svelte 5 runes, load functions, form actions
 - [drizzle-best-practices](https://github.com/ofershap/drizzle-best-practices) - Drizzle ORM — schema design, relations, type-safe queries
